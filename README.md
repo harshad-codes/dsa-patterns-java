@@ -15,6 +15,7 @@ Rebuilding DSA from scratch, pattern by pattern — no copied solutions.
 | Day | Date | Problem | Pattern | Status | Redo |
 |---|---|---|---|---|---|
 | 1 | 2026-12-30 | Nearby Repeat / Contains Duplicate II | HashMap: value -> latest index | Solved with graded hints | 2026-12-31, 2027-01-06 |
+| 2 | 2026-12-31 | Pair Finder / Two Sum | HashMap: value -> index, complement lookup | Solved with graded hints | 2027-01-01, 2027-01-07 |
 
 ## Patterns
 

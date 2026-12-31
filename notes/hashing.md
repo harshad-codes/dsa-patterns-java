@@ -14,3 +14,14 @@ instead of searching again?
 - Order: Check -> compare distance -> update.
 - Mistake: Counting steps instead of using j - i; put outside the loop.
 - Redo: 2026-12-31 and 2027-01-06, without looking.
+
+## Day 2: Pair Finder
+- Signal: Need two values that sum to target; at x, the partner is forced.
+- Brute force: Compare every pair. O(n^2).
+- Bottleneck: Repeatedly searching for the partner value.
+- Tool: HashMap, seen value -> index.
+- Invariant: Before index i, the map stores values seen before i.
+- Order: Compute needed = target - arr[i] -> check map -> store current.
+- Mistake: Reversed map (index -> value); checking only the previous element.
+- Complexity: O(n) average time, O(n) space.
+- Redo: 2027-01-01 and 2027-01-07, without looking.
