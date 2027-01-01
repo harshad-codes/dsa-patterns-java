@@ -25,3 +25,15 @@ instead of searching again?
 - Mistake: Reversed map (index -> value); checking only the previous element.
 - Complexity: O(n) average time, O(n) space.
 - Redo: 2027-01-01 and 2027-01-07, without looking.
+
+## Day 3 — Count the Pairs
+
+- Signal: count pairs (i < j) with arr[i] + arr[j] == target.
+- Brute force: check every pair. O(n^2).
+- Bottleneck: repeatedly searching for the partner value.
+- Tool: HashMap, value -> frequency.
+- Invariant: before index i, freq stores counts of values seen before i.
+- Order: pairs += freq[needed], then increment freq[arr[i]].
+- Mistake: using pairs++ instead of adding freq[needed]; also reading freq[needed] while updating freq[arr[i]].
+- Complexity: O(n) average time, O(n) space.
+- Redo: 2027-01-02, 2027-01-08.
