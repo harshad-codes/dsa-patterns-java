@@ -37,3 +37,15 @@ instead of searching again?
 - Mistake: using pairs++ instead of adding freq[needed]; also reading freq[needed] while updating freq[arr[i]].
 - Complexity: O(n) average time, O(n) space.
 - Redo: 2027-01-02, 2027-01-08.
+
+## Day 4 — Count Pairs With Absolute Difference K
+
+- Signal: count pairs (i < j) with |nums[i] - nums[j]| == k.
+- Brute force: check every pair. O(n^2).
+- Bottleneck: repeatedly searching for partner values.
+- Tool: HashMap, value -> frequency.
+- Invariant: before index i, freq stores counts of values seen before i.
+- Order: pairs += freq[x+k] + freq[x-k], then increment freq[x].
+- Mistake: k = 0 makes both partners the same key, so guard it to avoid double counting. Also redo trace added freq[current] instead of freq[needed].
+- Complexity: O(n) average time, O(n) space.
+- Redo: 2027-01-03, 2027-01-09.
